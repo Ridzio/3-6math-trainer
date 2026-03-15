@@ -1,0 +1,5 @@
+{
+  "name": "Math Trainer",
+  "description": "A simple math trainer with 2 attempts for addition problems.",
+  "requestFramePermissions": []
+}
